@@ -1,0 +1,34 @@
+{
+  "books": [
+    {
+      "name": "Sahih al-Bukhari",
+      "slug": "bukhari",
+      "total_books": 97
+    },
+    {
+      "name": "Sahih Muslim",
+      "slug": "muslim",
+      "total_books": 56
+    },
+    {
+      "name": "Jami at-Tirmidhi",
+      "slug": "tirmidhi",
+      "total_books": 49
+    },
+    {
+      "name": "Sunan Abu Dawood",
+      "slug": "abudawud",
+      "total_books": 43
+    },
+    {
+      "name": "Sunan an-Nasa'i",
+      "slug": "nasai",
+      "total_books": 52
+    },
+    {
+      "name": "Sunan Ibn Majah",
+      "slug": "ibnmajah",
+      "total_books": 37
+    }
+  ]
+}

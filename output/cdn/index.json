@@ -1,0 +1,34 @@
+{
+  "collections": [
+    {
+      "collection": "bukhari",
+      "total_hadith": 7277,
+      "chunks": 73
+    },
+    {
+      "collection": "muslim",
+      "total_hadith": 7368,
+      "chunks": 74
+    },
+    {
+      "collection": "nasai",
+      "total_hadith": 5685,
+      "chunks": 57
+    },
+    {
+      "collection": "tirmidhi",
+      "total_hadith": 4053,
+      "chunks": 41
+    },
+    {
+      "collection": "ibnmajah",
+      "total_hadith": 4079,
+      "chunks": 41
+    },
+    {
+      "collection": "abudawud",
+      "total_hadith": 5276,
+      "chunks": 53
+    }
+  ]
+}
